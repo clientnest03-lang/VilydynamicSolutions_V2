@@ -1088,6 +1088,9 @@ footer .email-content{
                 color: rgba(255, 255, 255, 0.9);
                 text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
             }
+            .email-content{
+                font-size:0.5rem;
+            }
         }
 
          @media (max-width:240px) {
